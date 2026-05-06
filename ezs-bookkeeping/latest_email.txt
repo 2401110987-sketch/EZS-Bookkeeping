@@ -1,0 +1,7 @@
+=== DUMMY EMAIL LOG ===
+Time: 2026-05-03 21:29:31
+To: j.nicoletalha@gmail.com
+Subject: Your EZS Password Reset Code
+Code: 963063
+Error: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo failed: No such host is known. 
+=======================

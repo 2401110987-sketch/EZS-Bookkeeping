@@ -1,0 +1,12 @@
+# Minimal Apache configuration for shared hosting (like ProFreeHost)
+# This will prevent 403 Forbidden and 500 Internal Server Errors
+
+DirectoryIndex landing.php index.php
+
+# ── Enable Rewrite Engine ─────────────────────────────────────
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+</IfModule>
+
+# Remove restrictive rules to ensure the website is accessible
+# Make sure your files (index.php, etc.) are directly in the htdocs folder

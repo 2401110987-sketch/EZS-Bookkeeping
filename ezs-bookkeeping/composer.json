@@ -1,0 +1,21 @@
+{
+    "name": "admin/ezs-bookkeeping",
+    "autoload": {
+        "psr-4": {
+            "Admin\\EzsBookkeeping\\": "src/"
+        }
+    },
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "shuchkin/simplexlsx": "^1.1",
+        "google/apiclient": "2.18"
+    },
+    "config": {
+        "audit": {
+            "ignore": {
+                "PKSA-y2cr-5h3j-g3ys": "*",
+                "PKSA-2kqm-ps5x-s4f5": "*"
+            }
+        }
+    }
+}

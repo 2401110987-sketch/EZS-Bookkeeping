@@ -1,0 +1,17 @@
+Starting Migration 5...
+Create services table: success
+Add service_id to service_requests: Duplicate column name 'service_id'
+Add FK for service_id: Can't create table `ezs_bookkeeping`.`service_requests` (errno: 121 "Duplicate key on write or update")
+Error selecting service_type: Unknown column 'service_type' in 'field list'
+Drop service_type from service_requests: Can't DROP COLUMN `service_type`; check that it exists
+Drop reviewer_name from service_requests: Can't DROP COLUMN `reviewer_name`; check that it exists
+Create business_registration_details: Can't create table `ezs_bookkeeping`.`business_registration_details` (errno: 150 "Foreign key constraint is incorrectly formed")
+Create other_service_details: Can't create table `ezs_bookkeeping`.`other_service_details` (errno: 150 "Foreign key constraint is incorrectly formed")
+Error selecting request_details: Unknown column 'request_details' in 'field list'
+Drop request_details from service_requests: Can't DROP COLUMN `request_details`; check that it exists
+Create chart_of_accounts: success
+Add account_id to journal_entries: Duplicate column name 'account_id'
+Drop account_code from journal_entries: Can't DROP COLUMN `account_code`; check that it exists
+Drop account_name from journal_entries: Can't DROP COLUMN `account_name`; check that it exists
+Add FK for account_id: Can't create table `ezs_bookkeeping`.`journal_entries` (errno: 121 "Duplicate key on write or update")
+Migration complete.

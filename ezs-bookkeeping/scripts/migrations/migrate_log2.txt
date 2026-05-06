@@ -1,0 +1,4 @@
+Starting fix...
+service_requests.id type: int(10) unsigned
+Create business_registration_details: Can't create table `ezs_bookkeeping`.`business_registration_details` (errno: 150 "Foreign key constraint is incorrectly formed")
+Create other_service_details: Can't create table `ezs_bookkeeping`.`other_service_details` (errno: 150 "Foreign key constraint is incorrectly formed")

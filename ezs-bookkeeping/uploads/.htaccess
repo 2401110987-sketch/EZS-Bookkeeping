@@ -1,0 +1,12 @@
+# Disable PHP execution in the uploads directory
+php_flag engine off
+
+# Block access to any file that might be executed as a script
+<FilesMatch "\.(php|php3|php4|php5|phtml|inc)$">
+    Require all denied
+</FilesMatch>
+
+# Explicitly allow safe document types (optional but good for defense-in-depth)
+<FilesMatch "\.(pdf|doc|docx|xls|xlsx|csv|jpg|jpeg|png)$">
+    Require all granted
+</FilesMatch>
